@@ -1,0 +1,116 @@
+.how-it-works {
+padding: 40px;
+background-color: #EAEFFA;
+
+}
+
+.hiw-title {
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 36px;
+letter-spacing: 0%;
+ color: rgba(9, 15, 78, 1);
+
+}
+
+.hiw-subtitle {
+ font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(76, 76, 76, 1);
+
+
+}
+
+.hiw-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin: 32px 0;
+}
+
+.hiw-card {
+  background: #fff;
+  border-radius: 12px;
+padding: 32px 24px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.hiw-card:hover {
+  transform: translateY(-5px);
+}
+
+.hiw-number {
+    font-family: 'Sriracha', cursive;
+font-weight: 400;
+font-style: Regular;
+font-size: 110.96px;
+line-height: 190%;
+ color: rgba(45, 150, 188, 1);
+ text-align: center;
+
+}
+
+.hiw-card h3 {
+font-family: 'Exo 2', sans-serif;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+color: rgba(9, 15, 78, 1);
+
+}
+
+.hiw-card p {
+font-family: 'Exo 2', sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 22px;
+
+
+}
+
+.hiw-img {
+  width: 100%;
+  max-height: 160px;
+  object-fit: contain;
+  margin-top: 16px;
+}
+
+.hiw-btn {
+  box-shadow: 0px 8px 24px 0px rgba(149, 157, 165, 0.2);
+background-color: #B3FC6A;
+    font-family: "Exo 2", Sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    display: block;
+    margin: 32px auto 0;
+    fill: #242424;
+    color: #242424;
+    border-radius: 13px 13px 13px 13px;
+    padding: 18px 40px 18px 40px;
+}
+
+.hiw-btn:hover {
+  background: #57cc99;
+ 
+}
+
+
+@media (max-width: 992px) {
+  .hiw-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hiw-steps {
+    grid-template-columns: 1fr;
+  }
+}

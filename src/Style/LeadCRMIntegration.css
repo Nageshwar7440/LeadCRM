@@ -1,0 +1,205 @@
+.integration-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: #fff;
+  position: relative;
+}
+
+.integration-title {
+  font-family: "Exo 2", sans-serif;
+  font-weight: 600;
+  font-size: 36px;
+  color: rgba(9, 15, 78, 1);
+  margin-bottom: 16px;
+}
+
+.integration-subtitle {
+  font-family: "Exo 2", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: rgba(77, 77, 77, 1);
+  text-align: center;
+  margin: 0 auto 40px;
+  max-width: 900px;
+  line-height: 1.5;
+}
+
+.integration-flow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.integration-left {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex: 1;
+  align-items: flex-start;
+  z-index: 2;
+}
+
+.integration-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.integration-image {
+  border-radius: 50px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid rgba(145, 225, 255, 1);
+}
+
+.integration-social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 12px;
+  gap: 8px;
+}
+
+.integration-social span {
+  font-family: "Exo 2", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: rgba(52, 52, 52, 1);
+}
+
+.integration-center {
+  box-shadow: 0px 8px 24px rgba(149, 157, 165, 0.2);
+  background: rgba(229, 250, 255, 1);
+  border: 1px solid rgba(229, 229, 229, 1);
+  border-radius: 50%;
+  padding: 20px;
+  z-index: 2;
+}
+
+.integration-center img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.integration-right {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  flex: 1;
+  align-items: flex-end;
+  z-index: 2;
+}
+
+.crm-app {
+  width: 65px;
+  height: 65px;
+  background: #f4f7ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #e0e0e0;
+}
+
+.integration-lines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.integration-lines path {
+  stroke-dasharray: 5, 5;
+  stroke-dashoffset: 0;
+  animation: dashmove 2s linear infinite;
+}
+
+@keyframes dashmove {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+
+.integration-btn {
+  margin-top: 40px;
+}
+
+.integration-btn button {
+  box-shadow: 0px 8px 24px rgba(149, 157, 165, 0.2);
+  background-color: #b3fc6a;
+  font-family: "Exo 2", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  display: block;
+  margin: 0 auto;
+  color: #242424;
+  border-radius: 12px;
+  padding: 16px 36px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.integration-btn button:hover {
+  background: #16a34a;
+  color: #fff;
+}
+
+@media (max-width: 992px) {
+  .integration-flow {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .integration-left,
+  .integration-right {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .integration-lines {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .integration-title {
+    font-size: 24px;
+  }
+
+  .integration-subtitle {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .integration-left,
+  .integration-right {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .integration-center img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .crm-app {
+    width: 55px;
+    height: 55px;
+  }
+
+  .integration-btn button {
+    width: 100%;
+    max-width: 280px;
+    font-size: 16px;
+    padding: 14px 20px;
+  }
+}

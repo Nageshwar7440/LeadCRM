@@ -1,0 +1,142 @@
+.heros-section {
+  background: rgba(234, 239, 250, 1);
+  padding: 40px;
+  margin-bottom: 140px;
+}
+
+.heros-subtitle {
+  font-family: "Exo 2";
+  font-weight: 600;
+  font-size: 36px;
+  color: rgba(9, 15, 78, 1);
+  display: contents;
+}
+
+.heros-banner {
+  background: linear-gradient(204.61deg, #0995c8 4.1%, #065d7d 77.57%);
+  margin-top: 30px;
+  border-radius: 12px;
+}
+
+.heros-title {
+  font-family: " Exo 2";
+  font-weight: 600;
+  font-size: 45.33px;
+  color: rgba(255, 255, 255, 1);
+  padding: 50px 50px 30px 50px;
+}
+
+.heros-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.heros-logos img {
+  border: 2.16px solid rgba(255, 255, 255, 1);
+  backdrop-filter: blur(15.560656547546387px);
+  backdrop-filter: blur(15.560656547546387px);
+}
+
+.heros-images {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.heros-btn {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.heros-btn button {
+  background: #22c55e;
+  color: #fff;
+  font-size: 18px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.heros-btn button:hover {
+  background: #16a34a;
+}
+
+@media (max-width: 1024px) {
+  .heros-title {
+    font-size: 32px;
+  }
+
+  .heros-images img {
+    width: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .heros-subtitle {
+    font-size: 24px;
+  }
+
+  .heros-title {
+    font-size: 24px;
+  }
+
+  .heros-logos img {
+    max-height: 28px;
+    padding: 4px;
+  }
+
+  .heros-images img {
+    width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heros-section {
+    padding: 20px 10px;
+    margin-bottom: 60px;
+  }
+
+  .heros-subtitle {
+    font-size: 20px;
+  }
+
+  .heros-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .heros-logos {
+    gap: 15px;
+  }
+
+  .heros-logos img {
+    max-height: 22px;
+  }
+
+  .heros-images {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .heros-images img {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .heros-btn button {
+    font-size: 16px;
+    padding: 12px 20px;
+    width: 100%;
+    max-width: 280px;
+  }
+}

@@ -1,0 +1,284 @@
+.features {
+  padding: 48px 24px;
+  text-align: center;
+}
+.features .container {
+  display: block !important;
+}
+.features-head {
+  display: grid;
+  gap: 16px;
+}
+
+.features h2 {
+  font-family: "Exo 2";
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1.2;
+  color: rgba(9, 15, 78, 1);
+  text-align: center;
+}
+
+.features p {
+  font-family: "Exo 2";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(77, 77, 77, 1);
+  margin-top: 10px;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+.tab-label {
+  font-family: "Exo 2";
+  font-weight: 600;
+  font-size: 16px;
+  color: rgba(9, 15, 78, 1);
+}
+.tab-btn {
+  background: transparent;
+  border: none;
+  padding: 11.2px 19.2px;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+.tab-btn.active {
+  color: #1d48a5;
+  border-bottom: 2px solid #1d48a5;
+}
+
+.note {
+  font-family: "Exo 2";
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(77, 77, 77, 1);
+  margin-top: 15px;
+}
+.badge {
+  border-radius: 24px;
+  padding: 4px 10px;
+  background: rgba(255, 220, 212, 1);
+  font-family: "Exo 2";
+  font-weight: 500;
+  font-size: 13px;
+  color: rgba(255, 76, 81, 1);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 32px;
+}
+.card {
+  background: #f9f9fc;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.card-title {
+  font-family: "Exo 2";
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+  color: rgba(38, 38, 38, 1);
+}
+.card-title-dark {
+  color: rgba(77, 77, 77, 1);
+}
+.link {
+  font-family: "Exo 2";
+  font-weight: 600;
+  font-size: 16px;
+  color: rgba(9, 119, 55, 1);
+}
+
+.profile {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+}
+.profile-left {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.profile-left-img {
+  display: flex;
+  gap: 8px;
+}
+.profile-left img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+.profile-left h4 {
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-size: 16px;
+  color: rgba(66, 66, 66, 1);
+  margin-top: 5px;
+}
+.profile-left p {
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1.4;
+  color: rgba(26, 26, 26, 1);
+}
+.btn {
+  margin-top: 8px;
+  border-radius: 4px;
+  padding: 10px 25px;
+  background: #333;
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-size: 13px;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.filters {
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px;
+}
+.filters img {
+  height: 200px;
+  max-width: 100%;
+}
+
+.vendor-card {
+  background: #fff;
+  border: 1.5px solid #d6d6f5;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+}
+.vendor-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 25px;
+  margin-left: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.vendor-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.vendor-label {
+  font-family: "Exo 2";
+  font-weight: 400;
+  font-size: 18px;
+  color: rgba(102, 102, 102, 1);
+}
+.vendor-box {
+  display: flex;
+  align-items: center;
+  background: rgba(244, 238, 238, 1);
+  border-radius: 20px;
+  gap: 8px;
+  padding: 6px 12px;
+}
+.vendor-name {
+  font-family: "Exo 2";
+  font-weight: 400;
+  font-size: 14px;
+  color: rgba(17, 24, 39, 1);
+}
+.vendor-box img {
+  width: 20px;
+  height: 20px;
+}
+.vendor-status {
+  font-size: 14px;
+}
+.vendor-status.error {
+  color: rgba(149, 149, 149, 1);
+}
+.vendor-status.success {
+  color: #28a745;
+  font-weight: 600;
+}
+.arrow {
+  position: absolute;
+  left: 40px;
+  bottom: -16px;
+  font-size: 20px;
+  color: #555;
+}
+
+@media (max-width: 1200px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 992px) {
+  .features h2 {
+    font-size: 28px;
+  }
+  .features p {
+    font-size: 15px;
+  }
+  .card-title {
+    font-size: 18px;
+  }
+}
+@media (max-width: 768px) {
+  .tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+  .profile {
+    flex-direction: column;
+    align-items: center;
+  }
+  .vendor-row {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 0;
+  }
+  .arrow {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .features {
+    padding: 32px 16px;
+  }
+  .features h2 {
+    font-size: 25px;
+  }
+  .tab-label {
+    font-size: 14px;
+  }
+  .vendor-card {
+    padding: 15px;
+  }
+}

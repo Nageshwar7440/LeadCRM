@@ -1,0 +1,188 @@
+.comparison {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.comparison-title {
+  font-family: "Exo 2", sans-serif;
+  font-weight: 600;
+  font-size: 36px; 
+  line-height: 1.2;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  color: #090f4e;
+}
+
+.comparison-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #fff7f8;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 25px 0;
+  font-family: "Exo 2", sans-serif;
+  font-weight: 600;
+  font-size: 24px; 
+  line-height: 1.2;
+  color: #d24b68;
+}
+
+.card-heading .tag {
+  margin-left: auto;
+}
+
+.card-heading.green {
+  color: #0f9d58;
+}
+
+.card-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.card-item img,
+.icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.card-title {
+  font-family: "Exo 2", sans-serif;
+  font-weight: 600;
+  font-size: 20px; 
+}
+
+.card-desc {
+  font-size: 14px; 
+  color: #555;
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+.tag {
+  padding: 6px 10px;
+  border-radius: 24px;
+  background: #ffdad4;
+  box-shadow: 0px 8px 24px rgba(17, 12, 46, 0.1);
+  color: #ff4c51;
+  font-family: "Exo 2", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.green {
+  background: #e6f8ef;
+  color: #0f9d58;
+}
+
+.cta {
+  margin-top: 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cta-btn {
+  box-shadow: 0px 8px 24px rgba(149, 157, 165, 0.2);
+  background-color: #b3fc6a;
+  font-family: "Exo 2", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: #242424;
+  border-radius: 13px;
+  padding: 14px 32px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #00b249;
+  color: #fff;
+}
+
+.cta-note {
+  font-family: "Caveat", cursive;
+  font-weight: 700;
+  font-size: 30px; 
+   color: #1d4841;
+  max-width: 220px;
+  text-align: center;
+}
+
+
+
+@media (max-width: 1200px) {
+  .comparison-title {
+    font-size: 32px; 
+  }
+
+  .card-heading {
+    font-size: 21px; 
+  }
+}
+
+@media (max-width: 900px) {
+  .comparison-container {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison-title {
+    font-size: 29px;
+  }
+}
+
+@media (max-width: 600px) {
+  .comparison {
+    padding: 20px 15px;
+  }
+
+  .comparison-title {
+    font-size: 24px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .card-heading {
+    font-size: 18px; 
+  }
+
+  .card-title {
+    font-size: 16px; 
+  }
+
+  .card-desc {
+    font-size: 13px; 
+  }
+
+  .cta-btn {
+    width: 100%;
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .cta-note {
+    font-size: 22px;
+  }
+}
